@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.27.2](https://github.com/GoogleCloudPlatform/cloud-sql-go-connector/compare/v1.27.1...v1.27.2) (2026-12-01)
+
+
+### Bug Fixes
+
+* update dependencies to latest ([#1254](https://github.com/GoogleCloudPlatform/cloud-sql-go-connector/issues/1254)) ([3e3ae3d](https://github.com/GoogleCloudPlatform/cloud-sql-go-connector/commit/3e3ae3de5322fc8271d1524e612bb150eb03afdd))
+* update dependencies to latest ([#1258](https://github.com/GoogleCloudPlatform/cloud-sql-go-connector/issues/1258)) ([17c1d9a](https://github.com/GoogleCloudPlatform/cloud-sql-go-connector/commit/17c1d9a349340bdb67781cd2fa1226a815ff4e68))
+* update dependencies to latest ([#1262](https://github.com/GoogleCloudPlatform/cloud-sql-go-connector/issues/1262)) ([ff20e88](https://github.com/GoogleCloudPlatform/cloud-sql-go-connector/commit/ff20e8841a571572e3f31308319969da10b80528))
+* update dependencies to latest ([#1265](https://github.com/GoogleCloudPlatform/cloud-sql-go-connector/issues/1265)) ([df2758e](https://github.com/GoogleCloudPlatform/cloud-sql-go-connector/commit/df2758e71b2490019ce8beaf5d078cca8747c47f))
+
 ## [1.27.1](https://github.com/GoogleCloudPlatform/cloud-sql-go-connector/compare/v1.27.0...v1.27.1) (2026-11-23)
 
 
